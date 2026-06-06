@@ -1,0 +1,7 @@
+FROM openjdk:8
+
+# Copy the JAR file into the container
+COPY target/Docker-first-App.jar Docker-first-App.jar
+
+# Define the entrypoint
+ENTRYPOINT ["java", "-jar", "/Docker-first-App.jar"]
